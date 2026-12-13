@@ -1,5 +1,4 @@
-# 宋律·定制 主题插件 bundle patch：把本客户端插件挂载进 profile 树。
-# 安装后由 `dsh plugin --profile web add dsh-theme-xuanzhi` 引入，无需手写这份 patch。
+# 宋律·宣纸：把客户端调色板 + 样式层挂进 profile 树。
 - insert:
-    - id: song-grid-theme
+    - id: xuanzhi-theme
       name: 'dsh-theme-xuanzhi'
